@@ -5,7 +5,7 @@
 Raspberry Pi Model 3 B
 Enabled I2C and SPI interfaces
 Python 2.7.x
-[RPi_LogNut](https://github.com/PlesaEEVBlog/RPi_LogNut) script.
+[RPi_LogNut](https://github.com/PlesaEEVBlog/RPi_LogNut/) script.
 linux-gpib for GPIB communications
 
 ## Currently supported sensors
